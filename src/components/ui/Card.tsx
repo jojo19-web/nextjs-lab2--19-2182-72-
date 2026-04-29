@@ -1,3 +1,4 @@
+﻿import Image from 'next/image';
 import type { Project } from '@/lib/types';
 
 interface CardProps {
@@ -7,11 +8,13 @@ interface CardProps {
 export function Card({ project }: CardProps) {
   return (
     <article className="group overflow-hidden rounded-3xl border border-slate-200/80 bg-white/90 p-6 shadow-glow transition duration-300 hover:-translate-y-1 hover:shadow-xl dark:border-slate-800/90 dark:bg-slate-900/80 sm:p-8">
-      <div className="relative overflow-hidden rounded-3xl bg-slate-100/80 dark:bg-slate-950/80">
-        <img
+      <div className="relative h-56 overflow-hidden rounded-3xl bg-slate-100/80 dark:bg-slate-950/80">
+        <Image
           src={project.imageUrl}
           alt={project.title}
-          className="h-56 w-full object-cover transition duration-300 group-hover:scale-105"
+          fill
+          sizes="(min-width: 1280px) 28rem, (min-width: 768px) 45vw, 90vw"
+          className="object-cover transition duration-300 group-hover:scale-105"
         />
       </div>
       <div className="mt-6 space-y-4">
