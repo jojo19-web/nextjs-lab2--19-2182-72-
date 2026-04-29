@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+.dark {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-slate-50 text-slate-950 transition-colors duration-300 ease-in-out;
+}
+
+.dark body {
+  @apply bg-slate-950 text-slate-100;
+}
+
+* {
+  scrollbar-color: #0ea5e9 #020617;
+}
+
+button,
+a,
+input,
+textarea {
+  @apply transition duration-200 ease-in-out;
+}
+
+section {
+  @apply w-full;
+}
+
+.hero-glow {
+  box-shadow: 0 0 0 14px rgba(56, 189, 248, 0.09);
+}

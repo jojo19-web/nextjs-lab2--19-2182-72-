@@ -1,0 +1,36 @@
+﻿export function About() {
+  return (
+    <section id="about" className="space-y-10 rounded-[2rem] border border-slate-200/80 bg-white/90 p-8 transition-colors duration-300 dark:border-slate-800/90 dark:bg-slate-950/80 sm:p-10">
+      <div className="space-y-4">
+        <p className="text-sm uppercase tracking-[0.28em] text-cyan-600 dark:text-cyan-300">About Me</p>
+        <h2 className="text-3xl font-semibold text-slate-950 sm:text-4xl dark:text-slate-100">A developer who values clarity, component design, and polished UI.</h2>
+      </div>
+
+      <div className="grid gap-10 lg:grid-cols-[1.4fr_1fr] lg:items-start">
+        <div className="space-y-6 text-slate-700 dark:text-slate-300">
+          <p>
+            I am a frontend-focused developer with a passion for building scalable React applications using TypeScript and Tailwind CSS. I enjoy turning ideas into clean, accessible interfaces that feel intuitive on every device.
+          </p>
+          <div className="grid gap-4 sm:grid-cols-2">
+            {['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'UI Design', 'Responsive Layouts'].map((skill) => (
+              <span key={skill} className="rounded-2xl border border-slate-300/90 bg-slate-100 px-4 py-3 text-sm text-slate-700 dark:border-slate-700/90 dark:bg-slate-900 dark:text-slate-300">
+                {skill}
+              </span>
+            ))}
+          </div>
+          <p>
+            I focus on reusable components, strong folder structure, and user-friendly navigation patterns. I also enjoy learning new design systems and improving web performance.
+          </p>
+        </div>
+        <div className="rounded-[2rem] border border-slate-200/80 bg-slate-100 p-8 text-center shadow-glow transition-colors duration-300 dark:border-slate-800/90 dark:bg-slate-950">
+          <div className="mx-auto mb-6 flex h-36 w-36 items-center justify-center rounded-full bg-slate-200 text-4xl font-semibold text-cyan-600 dark:bg-slate-900 dark:text-cyan-300">
+            YN
+          </div>
+          <p className="text-sm leading-7 text-slate-700 dark:text-slate-300">
+            I am currently building portfolio projects and refining the frontend experience for clients and collaborators. I enjoy problem solving, working with APIs, and delivering polished layouts.
+          </p>
+        </div>
+      </div>
+    </section>
+  );
+}

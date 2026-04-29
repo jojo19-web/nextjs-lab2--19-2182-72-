@@ -1,0 +1,13 @@
+﻿node_modules/
+.next/
+out/
+.DS_Store
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+coverage/
+.env*
+.npm-cache/
+node_modules_broken_install/
+node_modules_partial_install/
+
