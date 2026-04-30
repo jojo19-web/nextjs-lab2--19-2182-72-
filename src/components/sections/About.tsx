@@ -37,6 +37,7 @@ export function About() {
               className="object-cover"
             />
           </div>
+          <h3 className="text-xl font-semibold text-slate-950 dark:text-slate-100">Jonathan Marl S. Echeche</h3>
           <p className="text-sm leading-7 text-slate-700 dark:text-slate-300">
             I am currently building portfolio projects and refining the frontend experience for clients and collaborators. I enjoy problem solving, working with APIs, and delivering polished layouts.
           </p>
