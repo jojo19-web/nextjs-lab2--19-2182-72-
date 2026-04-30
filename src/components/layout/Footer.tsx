@@ -11,9 +11,9 @@ export function Footer() {
     <footer className="border-t border-slate-200/70 bg-white/90 py-10 transition-colors duration-300 dark:border-slate-800/80 dark:bg-slate-950/95">
       <div className="mx-auto grid max-w-7xl gap-8 px-6 sm:px-10 lg:grid-cols-[1fr_auto] lg:items-center lg:px-12">
         <div>
-          <p className="text-sm text-slate-600 dark:text-slate-400">Copyright {new Date().getFullYear()} Jonathan Marl S. Echeche. All rights reserved.</p>
+          <p className="text-sm text-slate-600 dark:text-slate-400">Copyright {new Date().getFullYear()} Your Name. All rights reserved.</p>
           <p className="mt-2 text-sm text-slate-500 dark:text-slate-500">
-            Reach me at <a href="mailto:jonathanmarl.echeche-19@cpu.edu.ph" className="text-cyan-600 hover:text-cyan-500 dark:text-cyan-300">jonathanmarl.echeche-19@cpu.edu.ph</a>.
+            Reach me at <a href="mailto:hello@example.com" className="text-cyan-600 hover:text-cyan-500 dark:text-cyan-300">hello@example.com</a>.
           </p>
         </div>
 
@@ -36,4 +36,3 @@ export function Footer() {
     </footer>
   );
 }
-

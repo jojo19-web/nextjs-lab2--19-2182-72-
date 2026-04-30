@@ -6,7 +6,7 @@ export function Hero() {
       <div className="absolute inset-x-0 top-0 h-72 bg-hero-gradient opacity-60" />
       <div className="relative mx-auto max-w-4xl space-y-8 text-center">
         <span className="inline-flex rounded-full bg-cyan-500/10 px-4 py-2 text-sm font-semibold uppercase tracking-[0.28em] text-cyan-600 dark:text-cyan-300">
-          Jonathan Marl S. Echeche
+          Web Developer Portfolio
         </span>
         <h1 className="text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl dark:text-slate-100">
           Crafting modern digital experiences with React and Next.js.
