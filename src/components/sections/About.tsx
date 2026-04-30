@@ -1,4 +1,8 @@
-﻿export function About() {
+﻿import Image from 'next/image';
+
+const profileGifUrl = 'https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXdlM2J4dzJyd3UweXY1aXBnMjh3ZmhxOXJwNDE2MXJ4azhseHNzOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/llWAXObcitkS7x9XiQ/giphy.gif';
+
+export function About() {
   return (
     <section id="about" className="space-y-10 rounded-[2rem] border border-slate-200/80 bg-white/90 p-8 transition-colors duration-300 dark:border-slate-800/90 dark:bg-slate-950/80 sm:p-10">
       <div className="space-y-4">
@@ -23,8 +27,15 @@
           </p>
         </div>
         <div className="rounded-[2rem] border border-slate-200/80 bg-slate-100 p-8 text-center shadow-glow transition-colors duration-300 dark:border-slate-800/90 dark:bg-slate-950">
-          <div className="mx-auto mb-6 flex h-36 w-36 items-center justify-center rounded-full bg-slate-200 text-4xl font-semibold text-cyan-600 dark:bg-slate-900 dark:text-cyan-300">
-            YN
+          <div className="relative mx-auto mb-6 h-40 w-40 overflow-hidden rounded-full border-4 border-cyan-300/80 bg-slate-200 shadow-xl shadow-cyan-500/20 dark:border-cyan-400/70 dark:bg-slate-900">
+            <Image
+              src={profileGifUrl}
+              alt="Animated profile visual"
+              fill
+              unoptimized
+              sizes="10rem"
+              className="object-cover"
+            />
           </div>
           <p className="text-sm leading-7 text-slate-700 dark:text-slate-300">
             I am currently building portfolio projects and refining the frontend experience for clients and collaborators. I enjoy problem solving, working with APIs, and delivering polished layouts.
