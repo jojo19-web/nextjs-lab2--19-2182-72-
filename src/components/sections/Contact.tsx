@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useState, type ChangeEvent, type FormEvent } from 'react';
 import { Button } from '@/components/ui/Button';
@@ -84,7 +84,7 @@ export function Contact() {
               value={form.email}
               onChange={handleChange('email')}
               className="w-full rounded-2xl border border-slate-300 bg-white px-4 py-3 text-slate-950 outline-none focus:border-cyan-400 focus:ring-2 focus:ring-cyan-300/20 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
-              placeholder="hello@example.com"
+              placeholder="jonathanmarl.echeche-19@cpu.edu.ph"
             />
             {errors.email ? <p className="text-sm text-rose-500">{errors.email}</p> : null}
           </div>
@@ -113,7 +113,7 @@ export function Contact() {
           <div className="mt-8 space-y-4 text-sm text-slate-700 dark:text-slate-300">
             <div>
               <p className="font-semibold text-slate-950 dark:text-slate-100">Email</p>
-              <p>hello@example.com</p>
+              <p>jonathanmarl.echeche-19@cpu.edu.ph</p>
             </div>
             <div>
               <p className="font-semibold text-slate-950 dark:text-slate-100">Location</p>
@@ -125,3 +125,4 @@ export function Contact() {
     </section>
   );
 }
+

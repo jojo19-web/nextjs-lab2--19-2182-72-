@@ -28,7 +28,7 @@ export function Header() {
     <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/90 backdrop-blur-xl transition-colors duration-300 dark:border-slate-800/80 dark:bg-slate-950/95">
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-4 sm:flex-nowrap sm:px-10 lg:px-12">
         <a href="#home" className="text-lg font-semibold uppercase tracking-[0.24em] text-slate-950 transition-colors duration-300 dark:text-cyan-300">
-          Portfolio
+          Jonathan
         </a>
 
         <div className="order-3 hidden w-full sm:order-2 sm:block sm:w-auto">
@@ -65,3 +65,4 @@ export function Header() {
     </header>
   );
 }
+

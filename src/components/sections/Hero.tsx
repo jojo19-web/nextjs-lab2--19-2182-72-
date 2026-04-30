@@ -1,4 +1,4 @@
-import { Button } from '@/components/ui/Button';
+﻿import { Button } from '@/components/ui/Button';
 
 export function Hero() {
   return (
@@ -9,7 +9,7 @@ export function Hero() {
           Web Developer Portfolio
         </span>
         <h1 className="text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl dark:text-slate-100">
-          Crafting modern digital experiences with React and Next.js.
+          Jonathan Marl S. Echeche
         </h1>
         <p className="mx-auto max-w-2xl text-base leading-8 text-slate-600 sm:text-lg dark:text-slate-300">
           I build accessible, responsive interfaces with reusable components, clean TypeScript, and polished Tailwind styling.
@@ -26,3 +26,4 @@ export function Hero() {
     </section>
   );
 }
+

@@ -5,8 +5,8 @@ import { Footer } from '@/components/layout/Footer';
 import { Header } from '@/components/layout/Header';
 
 export const metadata: Metadata = {
-  title: 'Portfolio | Next.js App',
-  description: 'A personal portfolio built with Next.js, TypeScript, and Tailwind CSS.',
+  title: 'Jonathan Marl S. Echeche | Portfolio',
+  description: 'Jonathan Marl S. Echeche personal portfolio built with Next.js, TypeScript, and Tailwind CSS.',
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
@@ -22,3 +22,4 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     </html>
   );
 }
+
