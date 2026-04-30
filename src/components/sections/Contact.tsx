@@ -1,4 +1,4 @@
-﻿'use client';
+'use client';
 
 import { useState, type ChangeEvent, type FormEvent } from 'react';
 import { Button } from '@/components/ui/Button';
@@ -125,5 +125,3 @@ export function Contact() {
     </section>
   );
 }
-
-

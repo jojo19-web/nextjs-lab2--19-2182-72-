@@ -6,10 +6,6 @@
         protocol: 'https',
         hostname: 'images.unsplash.com',
       },
-      {
-        protocol: 'https',
-        hostname: 'media2.giphy.com',
-      },
     ],
   },
 };
