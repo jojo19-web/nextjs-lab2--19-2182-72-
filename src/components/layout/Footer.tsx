@@ -1,4 +1,5 @@
 ﻿import type { SocialLink } from '@/lib/types';
+import { Navigation } from './Navigation';
 
 const socialLinks: SocialLink[] = [
   { platform: 'GitHub', url: 'https://github.com/', icon: 'GH' },
@@ -15,6 +16,9 @@ export function Footer() {
           <p className="mt-2 text-sm text-slate-500 dark:text-slate-500">
             Reach me at <a href="mailto:hello@example.com" className="text-cyan-600 hover:text-cyan-500 dark:text-cyan-300">hello@example.com</a>.
           </p>
+          <div className="mt-5">
+            <Navigation />
+          </div>
         </div>
 
         <div className="flex flex-wrap items-center gap-4 text-sm text-slate-700 dark:text-slate-300">
