@@ -113,11 +113,11 @@ export function Contact() {
           <div className="mt-8 space-y-4 text-sm text-slate-700 dark:text-slate-300">
             <div>
               <p className="font-semibold text-slate-950 dark:text-slate-100">Email</p>
-              <p>hello@example.com</p>
+              <p>jonathanmarl.echeche-19@cpu.edu.ph</p>
             </div>
             <div>
               <p className="font-semibold text-slate-950 dark:text-slate-100">Location</p>
-              <p>Remote / Anywhere</p>
+              <p>Buhang Jaro, Iloilo City</p>
             </div>
           </div>
         </div>

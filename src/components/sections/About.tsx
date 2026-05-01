@@ -3,6 +3,15 @@
 const profileGifUrl = 'https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExeXdlM2J4dzJyd3UweXY1aXBnMjh3ZmhxOXJwNDE2MXJ4azhseHNzOCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/llWAXObcitkS7x9XiQ/giphy.gif';
 
 export function About() {
+  const skills = [
+    { label: 'React', icon: '⚛️' },
+    { label: 'Next.js', icon: '⏭️' },
+    { label: 'TypeScript', icon: 'TS' },
+    { label: 'Tailwind CSS', icon: '🌬️' },
+    { label: 'UI Design', icon: '🎨' },
+    { label: 'Responsive Layouts', icon: '📱' },
+  ];
+
   return (
     <section id="about" className="portfolio-panel space-y-10 p-8 sm:p-10">
       <div className="space-y-4">
@@ -16,9 +25,12 @@ export function About() {
             I am a frontend-focused developer with a passion for building scalable React applications using TypeScript and Tailwind CSS. I enjoy turning ideas into clean, accessible interfaces that feel intuitive on every device.
           </p>
           <div className="grid gap-4 sm:grid-cols-2">
-            {['React', 'Next.js', 'TypeScript', 'Tailwind CSS', 'UI Design', 'Responsive Layouts'].map((skill) => (
-              <span key={skill} className="rounded-2xl border border-slate-300/70 bg-white/70 px-4 py-3 text-sm font-medium text-slate-700 shadow-sm dark:border-slate-700/80 dark:bg-slate-900/80 dark:text-slate-300">
-                {skill}
+            {skills.map((skill) => (
+              <span key={skill.label} className="flex items-center gap-3 rounded-2xl border border-slate-300/70 bg-white/70 px-4 py-3 text-sm font-medium text-slate-700 shadow-sm dark:border-slate-700/80 dark:bg-slate-900/80 dark:text-slate-300">
+                <span aria-hidden="true" className="inline-flex h-9 w-9 items-center justify-center rounded-full bg-cyan-500/10 text-base text-cyan-600 dark:bg-cyan-500/15 dark:text-cyan-300">
+                  {skill.icon}
+                </span>
+                {skill.label}
               </span>
             ))}
           </div>

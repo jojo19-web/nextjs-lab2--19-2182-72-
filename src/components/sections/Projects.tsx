@@ -7,7 +7,7 @@ const projects: Project[] = [
     title: 'Task Tracker UI',
     description: 'A task management dashboard built with Next.js, Tailwind, and reusable UI components for tracking progress and deadlines.',
     technologies: ['Next.js', 'TypeScript', 'Tailwind CSS'],
-    imageUrl: 'https://images.unsplash.com/photo-1517430816045-df4b7de17219?auto=format&fit=crop&w=900&q=80',
+    imageUrl: 'https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80',
     githubUrl: 'https://github.com/',
     liveUrl: 'https://vercel.com/',
   },

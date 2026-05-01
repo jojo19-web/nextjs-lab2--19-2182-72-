@@ -13,7 +13,7 @@ export function Footer() {
         <div>
           <p className="text-sm text-slate-600 dark:text-slate-400">Copyright {new Date().getFullYear()} Your Name. All rights reserved.</p>
           <p className="mt-2 text-sm text-slate-500 dark:text-slate-500">
-            Reach me at <a href="mailto:hello@example.com" className="text-cyan-600 hover:text-cyan-500 dark:text-cyan-300">hello@example.com</a>.
+            Reach me at <a href="mailto:hello@example.com" className="text-cyan-600 hover:text-cyan-500 dark:text-cyan-300">jonathanmarl.echeche-19@cpu.edu.ph</a>.
           </p>
         </div>
 
