@@ -25,7 +25,7 @@ export function Header() {
   };
 
   return (
-    <header className="sticky top-0 z-50 border-b border-slate-200/70 bg-white/90 backdrop-blur-xl transition-colors duration-300 dark:border-slate-800/80 dark:bg-slate-950/95">
+    <header className="sticky top-0 z-50 border-b border-white/60 bg-white/80 shadow-sm shadow-slate-900/5 backdrop-blur-xl transition-colors duration-300 dark:border-slate-800/80 dark:bg-slate-950/85">
       <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-4 px-6 py-4 sm:flex-nowrap sm:px-10 lg:px-12">
         <a href="#home" className="text-lg font-semibold uppercase tracking-[0.24em] text-slate-950 transition-colors duration-300 dark:text-cyan-300">
           Portfolio
@@ -39,7 +39,7 @@ export function Header() {
           <button
             type="button"
             onClick={toggleTheme}
-            className="inline-flex h-11 w-11 items-center justify-center rounded-full border border-slate-300 bg-white text-sm font-semibold text-slate-950 transition hover:border-cyan-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
+            className="inline-flex h-11 min-w-16 items-center justify-center rounded-full border border-slate-300 bg-white/90 px-3 text-sm font-semibold text-slate-950 shadow-sm transition hover:border-cyan-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100"
             aria-label="Toggle dark mode"
           >
             {theme === 'dark' ? 'Sun' : 'Moon'}
@@ -47,7 +47,7 @@ export function Header() {
           <button
             type="button"
             onClick={() => setMenuOpen((current) => !current)}
-            className="inline-flex items-center rounded-full border border-slate-300 bg-white p-3 text-slate-950 transition hover:border-cyan-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 sm:hidden"
+            className="inline-flex items-center rounded-full border border-slate-300 bg-white/90 p-3 text-slate-950 shadow-sm transition hover:border-cyan-400 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-100 sm:hidden"
             aria-label="Toggle navigation menu"
             aria-expanded={menuOpen}
           >

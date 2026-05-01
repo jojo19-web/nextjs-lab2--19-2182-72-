@@ -1,4 +1,4 @@
-'use client';
+﻿'use client';
 
 import { useState, type ChangeEvent, type FormEvent } from 'react';
 import { Button } from '@/components/ui/Button';
@@ -48,14 +48,14 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="space-y-8 rounded-[2rem] border border-slate-200/80 bg-white/90 p-8 transition-colors duration-300 dark:border-slate-800/90 dark:bg-slate-950/80 sm:p-10">
+    <section id="contact" className="space-y-8 portfolio-panel p-8 sm:p-10">
       <div className="space-y-4">
         <p className="text-sm uppercase tracking-[0.28em] text-cyan-600 dark:text-cyan-300">Get in Touch</p>
         <h2 className="text-3xl font-semibold text-slate-950 sm:text-4xl dark:text-slate-100">Send a message and let&apos;s build something great together.</h2>
       </div>
 
       <div className="grid gap-10 lg:grid-cols-[1.2fr_0.8fr] lg:items-start">
-        <form onSubmit={handleSubmit} className="space-y-6 rounded-[2rem] border border-slate-200/80 bg-slate-50 p-6 sm:p-8 transition-colors duration-300 dark:border-slate-800/90 dark:bg-slate-950/90">
+        <form onSubmit={handleSubmit} className="space-y-6 rounded-[2rem] border border-white/70 bg-slate-50/85 p-6 shadow-xl shadow-slate-900/5 backdrop-blur sm:p-8 dark:border-slate-700/70 dark:bg-slate-950/80">
           {submitted && (
             <div className="rounded-2xl bg-cyan-500/10 p-4 text-sm text-cyan-700 dark:text-cyan-200">
               Thanks! Your message has been received. I&apos;ll respond as soon as possible.
@@ -105,7 +105,7 @@ export function Contact() {
           <Button type="submit">Send Message</Button>
         </form>
 
-        <div className="rounded-[2rem] border border-slate-200/80 bg-slate-50 p-8 text-slate-800 shadow-glow transition-colors duration-300 dark:border-slate-800/90 dark:bg-slate-950 dark:text-slate-300">
+        <div className="rounded-[2rem] border border-white/70 bg-slate-50/85 p-8 text-slate-800 shadow-xl shadow-slate-900/5 backdrop-blur dark:border-slate-700/70 dark:bg-slate-950/80 dark:text-slate-300">
           <h3 className="text-xl font-semibold text-slate-950 dark:text-slate-100">Contact Information</h3>
           <p className="mt-4 leading-7 text-slate-700 dark:text-slate-400">
             Feel free to reach out for project inquiries, collaborations, or questions. I&apos;m always open to new opportunities and ideas.
@@ -125,3 +125,5 @@ export function Contact() {
     </section>
   );
 }
+
+

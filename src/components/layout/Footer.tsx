@@ -8,7 +8,7 @@ const socialLinks: SocialLink[] = [
 
 export function Footer() {
   return (
-    <footer className="border-t border-slate-200/70 bg-white/90 py-10 transition-colors duration-300 dark:border-slate-800/80 dark:bg-slate-950/95">
+    <footer className="border-t border-white/60 bg-white/80 py-10 shadow-sm shadow-slate-900/5 backdrop-blur-xl transition-colors duration-300 dark:border-slate-800/80 dark:bg-slate-950/85">
       <div className="mx-auto grid max-w-7xl gap-8 px-6 sm:px-10 lg:grid-cols-[1fr_auto] lg:items-center lg:px-12">
         <div>
           <p className="text-sm text-slate-600 dark:text-slate-400">Copyright {new Date().getFullYear()} Your Name. All rights reserved.</p>
@@ -24,7 +24,7 @@ export function Footer() {
               href={link.url}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-slate-100 px-4 py-2 text-slate-700 transition hover:border-cyan-400 hover:text-cyan-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:text-cyan-300"
+              className="inline-flex items-center gap-2 rounded-full border border-slate-300 bg-white/80 px-4 py-2 text-slate-700 shadow-sm transition hover:border-cyan-400 hover:text-cyan-600 dark:border-slate-700 dark:bg-slate-900 dark:text-slate-200 dark:hover:text-cyan-300"
               aria-label={`Visit my ${link.platform}`}
             >
               <span className="text-xs font-bold tracking-widest">{link.icon}</span>

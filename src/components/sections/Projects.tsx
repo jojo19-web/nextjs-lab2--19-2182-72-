@@ -1,4 +1,4 @@
-import { Card } from '@/components/ui/Card';
+﻿import { Card } from '@/components/ui/Card';
 import type { Project } from '@/lib/types';
 
 const projects: Project[] = [
@@ -33,7 +33,7 @@ const projects: Project[] = [
 
 export function Projects() {
   return (
-    <section id="projects" className="space-y-8 rounded-[2rem] border border-slate-200/80 bg-white/90 p-8 transition-colors duration-300 dark:border-slate-800/90 dark:bg-slate-950/80 sm:p-10">
+    <section id="projects" className="space-y-8 portfolio-panel p-8 sm:p-10">
       <div className="space-y-4">
         <p className="text-sm uppercase tracking-[0.28em] text-cyan-600 dark:text-cyan-300">Featured Work</p>
         <h2 className="text-3xl font-semibold text-slate-950 sm:text-4xl dark:text-slate-100">Projects built with clean components and responsive layout.</h2>
@@ -50,3 +50,5 @@ export function Projects() {
     </section>
   );
 }
+
+

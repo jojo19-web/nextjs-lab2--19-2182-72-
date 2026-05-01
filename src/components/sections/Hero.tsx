@@ -1,11 +1,13 @@
-import { Button } from '@/components/ui/Button';
+﻿import { Button } from '@/components/ui/Button';
 
 export function Hero() {
   return (
-    <section id="home" className="relative overflow-hidden rounded-[2rem] border border-slate-200/80 bg-white/90 px-6 py-24 shadow-sm transition-colors duration-300 dark:border-slate-800/90 dark:bg-slate-950/95 sm:px-10 lg:px-14">
-      <div className="absolute inset-x-0 top-0 h-72 bg-hero-gradient opacity-60" />
+    <section id="home" className="portfolio-panel relative overflow-hidden px-6 py-24 sm:px-10 lg:px-14">
+      <div className="absolute inset-x-0 top-0 h-72 bg-hero-gradient opacity-70" />
+      <div className="absolute -right-20 -top-20 h-56 w-56 rounded-full bg-cyan-400/20 blur-3xl" />
+      <div className="absolute -bottom-24 -left-20 h-64 w-64 rounded-full bg-slate-900/10 blur-3xl dark:bg-cyan-500/10" />
       <div className="relative mx-auto max-w-4xl space-y-8 text-center">
-        <span className="inline-flex rounded-full bg-cyan-500/10 px-4 py-2 text-sm font-semibold uppercase tracking-[0.28em] text-cyan-600 dark:text-cyan-300">
+        <span className="inline-flex rounded-full border border-cyan-400/30 bg-cyan-500/10 px-4 py-2 text-sm font-semibold uppercase tracking-[0.28em] text-cyan-700 shadow-sm shadow-cyan-500/10 dark:text-cyan-300">
           Web Developer Portfolio
         </span>
         <h1 className="text-4xl font-semibold tracking-tight text-slate-950 sm:text-5xl dark:text-slate-100">

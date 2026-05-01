@@ -7,7 +7,7 @@ interface CardProps {
 
 export function Card({ project }: CardProps) {
   return (
-    <article className="group overflow-hidden rounded-3xl border border-slate-200/80 bg-white/90 p-6 shadow-glow transition duration-300 hover:-translate-y-1 hover:shadow-xl dark:border-slate-800/90 dark:bg-slate-900/80 sm:p-8">
+    <article className="group overflow-hidden rounded-3xl border border-white/70 bg-white/85 p-6 shadow-xl shadow-slate-900/10 backdrop-blur transition duration-300 hover:-translate-y-1 hover:shadow-2xl dark:border-slate-700/80 dark:bg-slate-900/85 sm:p-8">
       <div className="relative h-56 overflow-hidden rounded-3xl bg-slate-100/80 dark:bg-slate-950/80">
         <Image
           src={project.imageUrl}
@@ -24,7 +24,7 @@ export function Card({ project }: CardProps) {
         </div>
         <div className="flex flex-wrap gap-2">
           {project.technologies.map((tech) => (
-            <span key={tech} className="rounded-full border border-slate-300/80 bg-slate-100 px-3 py-1 text-xs text-slate-700 dark:border-slate-700/80 dark:bg-slate-900 dark:text-slate-300">
+            <span key={tech} className="rounded-full border border-slate-300/70 bg-white/70 px-3 py-1 text-xs text-slate-700 dark:border-slate-700/80 dark:bg-slate-950/70 dark:text-slate-300">
               {tech}
             </span>
           ))}
@@ -45,7 +45,7 @@ export function Card({ project }: CardProps) {
               href={project.liveUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex rounded-full border border-slate-300 bg-transparent px-4 py-2 text-sm font-semibold text-slate-950 transition hover:border-cyan-400 hover:text-cyan-500 dark:border-slate-700 dark:text-slate-100 dark:hover:text-cyan-300"
+              className="inline-flex rounded-full border border-slate-300 bg-white/70 px-4 py-2 text-sm font-semibold text-slate-950 transition hover:border-cyan-400 hover:text-cyan-600 dark:border-slate-700 dark:bg-slate-950/50 dark:text-slate-100 dark:hover:text-cyan-300"
             >
               Live Demo
             </a>
